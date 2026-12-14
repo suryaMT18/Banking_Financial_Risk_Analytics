@@ -1,0 +1,14 @@
+Sheet_Name,Excel_Row,Column_Name,Issue_Type,Introduced_Value,Expected_Correction
+Customer_Details,7,Monthly_Income,Missing Value,Blank,Investigate source or document missing income
+Customer_Details,12,City,Missing Value,Blank,Verify and standardise customer city
+Customer_Details,502,Customer_ID,Duplicate Record,CUST1021,Identify duplicate and retain the correct customer record
+Repayment_History,7,Payment_Date,Missing Value,Blank,Check payment records and verify whether payment occurred
+Loan_Applications,7,Application_Date,Inconsistent Date Format,26-02-2024,Convert all application dates into a consistent date format
+Loan_Applications,12,Application_Date,Inconsistent Date Format,2024/03/15,Convert all application dates into a consistent date format
+Repayment_History,2,Payment_Date,Inconsistent Date Format,21/04/2026,Standardise payment date format
+Loan_Applications,2,Loan_Status,Inconsistent Status Label,approved ,Standardise status to Approved
+Repayment_History,2,Payment_Status,Inconsistent Status Label,paid,Standardise payment status labels
+Repayment_History,3,Payment_Status,Inconsistent Status Label,OVERDUE,Standardise payment status labels
+Customer_Details,17,Age,Unusual Numeric Value,150,Verify age against the valid age range
+Customer_Details,27,Monthly_Income,Unusual Numeric Value,-5000,Investigate and correct negative income
+Loan_Applications,32,Loan_Amount,Unusual Numeric Value,-10000,Verify loan amount and correct invalid negative value
